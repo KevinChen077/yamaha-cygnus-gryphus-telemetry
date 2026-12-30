@@ -1,0 +1,25 @@
+# Local workspace & capture artifacts (NEVER commit)
+apks/
+decompiled/
+captures/
+tools/
+platform-tools/
+
+# Python virtualenvs & caches
+.venv/
+__pycache__/
+*.pyc
+
+# Android / Gradle build outputs & local config
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+*.cfa
+*.log
+*.jsonl
+*.csv

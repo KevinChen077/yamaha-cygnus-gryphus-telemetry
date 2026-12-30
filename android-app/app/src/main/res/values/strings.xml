@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Cygnus Telemetry</string>
+
+    <!-- Strip & ODO -->
+    <string name="lbl_coolant">Coolant</string>
+    <string name="lbl_voltage">Battery</string>
+    <string name="lbl_throttle">Throttle</string>
+    <string name="lbl_odo">Odometer</string>
+
+    <!-- Tabs -->
+    <string name="tab_engine">Engine</string>
+    <string name="tab_fuel">Fuel</string>
+    <string name="tab_electrical">Electrical</string>
+
+    <!-- Engine Page -->
+    <string name="row_rpm">Engine speed</string>
+    <string name="row_iat">Intake air temp</string>
+    <string name="row_ign">Ignition advance (raw)</string>
+    <string name="row_load">Engine load (raw)</string>
+    <string name="row_map">Manifold pressure MAP (raw)</string>
+
+    <!-- Fuel Page -->
+    <string name="row_fuel_rate">Instant fuel rate</string>
+    <string name="row_fuel_econ">Est. fuel economy</string>
+    <string name="row_stft">Short-term fuel trim (raw)</string>
+    <string name="row_ltft">Long-term fuel trim (raw)</string>
+    <string name="row_o2_fb">O2 feedback (raw)</string>
+
+    <!-- Electrical Page -->
+    <string name="row_ccu_hz">CCU link rate</string>
+    <string name="row_starter">Starter state</string>
+    <string name="row_crank_count">Start count</string>
+    <string name="row_throttle_pct">Throttle position</string>
+    <string name="row_o2_flow">O2 / flow (raw)</string>
+
+    <!-- Values & Status -->
+    <string name="val_cranking">Cranking</string>
+    <string name="val_idle">Standby</string>
+    <string name="fmt_count">%d</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_connected_hz">Connected · %.0f Hz</string>
+    <string name="status_disconnected_last">Disconnected · Last %s</string>
+    <string name="status_not_connected">Not connected</string>
+    <string name="status_no_bt_perm">Bluetooth permission required</string>
+    <string name="status_no_ccu">No paired CCU found</string>
+
+    <!-- Bottom Bar -->
+    <string name="btn_connect">Connect</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="btn_record">Record</string>
+    <string name="btn_stop">Stop</string>
+
+    <!-- Settings Dialog -->
+    <string name="dlg_settings_title">Cluster Settings</string>
+    <string name="dlg_close">Close</string>
+    <string name="dlg_save">Apply</string>
+    <string name="dlg_cancel">Cancel</string>
+    <string name="theme_1_sub">Dark charcoal · 240° RPM arc · DIN narrow</string>
+    <string name="theme_2_sub">Deep blue-black · Horizontal segmented bar · Cobalt blue</string>
+    <string name="theme_3_sub">Pure black · Dual round dials · Fine ticks</string>
+    <string name="theme_4_sub">Pure black · Center pointer dial · Dual aux dials</string>
+
+    <string name="row_language">Language / 語言</string>
+    <string name="lang_system">System default</string>
+    <string name="lang_zh_tw">繁體中文</string>
+    <string name="lang_en">English</string>
+</resources>

@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Cygnus Telemetry</string>
+
+    <!-- Strip & ODO -->
+    <string name="lbl_coolant">水溫</string>
+    <string name="lbl_voltage">電壓</string>
+    <string name="lbl_throttle">油門開度</string>
+    <string name="lbl_odo">總里程</string>
+
+    <!-- Tabs -->
+    <string name="tab_engine">引擎</string>
+    <string name="tab_fuel">燃油</string>
+    <string name="tab_electrical">電系</string>
+
+    <!-- Engine Page -->
+    <string name="row_rpm">引擎轉速</string>
+    <string name="row_iat">進氣溫度</string>
+    <string name="row_ign">點火提前角 (raw)</string>
+    <string name="row_load">引擎負荷 (raw)</string>
+    <string name="row_map">進氣壓力 MAP (raw)</string>
+
+    <!-- Fuel Page -->
+    <string name="row_fuel_rate">瞬時噴油量</string>
+    <string name="row_fuel_econ">推估瞬時油耗</string>
+    <string name="row_stft">短期燃油修正 (raw)</string>
+    <string name="row_ltft">長期燃油修正 (raw)</string>
+    <string name="row_o2_fb">含氧回饋 (raw)</string>
+
+    <!-- Electrical Page -->
+    <string name="row_ccu_hz">CCU 連線品質</string>
+    <string name="row_starter">啟動馬達狀態</string>
+    <string name="row_crank_count">本次啟動次數</string>
+    <string name="row_throttle_pct">油門開度</string>
+    <string name="row_o2_flow">含氧／氣流 (raw)</string>
+
+    <!-- Values & Status -->
+    <string name="val_cranking">啟動中</string>
+    <string name="val_idle">待機</string>
+    <string name="fmt_count">%d 次</string>
+    <string name="status_connected">已連線</string>
+    <string name="status_connected_hz">已連線 · %.0f Hz</string>
+    <string name="status_disconnected_last">已斷線 · 最後更新 %s</string>
+    <string name="status_not_connected">未連線</string>
+    <string name="status_no_bt_perm">缺少藍牙權限</string>
+    <string name="status_no_ccu">未找到已配對 CCU</string>
+
+    <!-- Bottom Bar -->
+    <string name="btn_connect">連線</string>
+    <string name="btn_disconnect">斷線</string>
+    <string name="btn_record">記錄</string>
+    <string name="btn_stop">停止</string>
+
+    <!-- Settings Dialog -->
+    <string name="dlg_settings_title">儀表設定</string>
+    <string name="dlg_close">關閉</string>
+    <string name="dlg_save">儲存套用</string>
+    <string name="dlg_cancel">取消</string>
+    <string name="theme_1_sub">深炭灰底 · 240° 轉速弧 · DIN 窄體</string>
+    <string name="theme_2_sub">深藍黑底 · 水平分段轉速條 · 鈷藍強調色</string>
+    <string name="theme_3_sub">純黑底 · 左右雙圓錶 · 細密刻度</string>
+    <string name="theme_4_sub">純黑底 · 中央大圓指針 · 雙輔助小圓</string>
+
+    <string name="row_language">語言 / Language</string>
+    <string name="lang_system">跟隨系統</string>
+    <string name="lang_zh_tw">繁體中文</string>
+    <string name="lang_en">English</string>
+</resources>
