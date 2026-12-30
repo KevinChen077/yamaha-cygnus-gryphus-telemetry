@@ -17,6 +17,27 @@ BLE GATT telemetry notes, Python `bleak` read-only monitor, and an Android Kotli
 
 ---
 
+## Screenshots (Real Device — Landscape Immersive & Portrait)
+
+| Theme 1 (240° Arc · DIN Narrow) | Theme 2 (Horizontal Segmented Bar) |
+|---|---|
+| ![Theme 1 Landscape](docs/screenshots/theme1-landscape.png) | ![Theme 2 Landscape](docs/screenshots/theme2-landscape.png) |
+
+| Theme 3 (Dual Round Dials) | Theme 4 (Center Pointer + Aux Dials) |
+|---|---|
+| ![Theme 3 Landscape](docs/screenshots/theme3-landscape.png) | ![Theme 4 Landscape](docs/screenshots/theme4-landscape.png) |
+
+<details>
+<summary>Portrait Mode (Click to expand)</summary>
+
+<p align="center">
+  <img src="docs/screenshots/theme1-portrait.png" alt="Theme 1 Portrait" width="320" />
+</p>
+
+</details>
+
+---
+
 ## Quick Start
 
 1. **Requirements**: Android 12+ (`minSdk 31`) with your Yamaha Cygnus Gryphus 6.5 already paired in Android Bluetooth (`YCCU_*`).

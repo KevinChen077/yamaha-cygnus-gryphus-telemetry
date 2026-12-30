@@ -17,6 +17,27 @@
 
 ---
 
+## 實機截圖（橫向沉浸模式與直式介面）
+
+| Theme 1（240° 轉速弧 · DIN 窄體） | Theme 2（水平分段式轉速條） |
+|---|---|
+| ![Theme 1 Landscape](docs/screenshots/theme1-landscape.png) | ![Theme 2 Landscape](docs/screenshots/theme2-landscape.png) |
+
+| Theme 3（左右雙圓錶） | Theme 4（中央大圓指針＋雙輔助小圓） |
+|---|---|
+| ![Theme 3 Landscape](docs/screenshots/theme3-landscape.png) | ![Theme 4 Landscape](docs/screenshots/theme4-landscape.png) |
+
+<details>
+<summary>直式介面預覽（點擊展開）</summary>
+
+<p align="center">
+  <img src="docs/screenshots/theme1-portrait.png" alt="Theme 1 Portrait" width="320" />
+</p>
+
+</details>
+
+---
+
 ## 快速開始（使用方式）
 
 1. **環境需求**：Android 12 以上（`minSdk 31`），手機藍牙已配對你的勁戰 6.5（裝置名稱 `YCCU_*`）。
